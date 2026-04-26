@@ -1,0 +1,55 @@
+.city-section {
+  padding: 60px 20px;
+  background: #f9fbff;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  color: #1a2b49;
+  margin-bottom: 40px;
+}
+
+/* Grid */
+.city-container {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Card */
+.city-card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 1.2rem;
+  font-weight: 500;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.city-card:hover {
+  background: #007bff;
+  color: white;
+  transform: translateY(-5px);
+}
+
+/* 🔥 Responsive */
+@media (max-width: 900px) {
+  .city-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .city-container {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+}

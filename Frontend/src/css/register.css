@@ -1,0 +1,84 @@
+.register-container {
+  min-height: 91vh;
+  display: flex;
+  padding-top: 15px;
+  justify-content: center;
+  align-items: center;
+  background: #f1f5f9;
+}
+.ca{
+  color: rgb(123, 116, 116);
+}
+
+.register-box {
+  width: 400px;
+  margin-bottom: 11px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.register-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.register-box input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.role-section {
+  margin: 10px 0 15px;
+}
+
+.role-section p {
+  color: rgb(74, 72, 72);
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.dd{
+  position: relative;
+  top: 28px;
+}
+
+.role-section label {
+  margin-right: 15px;
+  position: relative;
+  color: rgb(86, 80, 80);
+  cursor: pointer;
+}
+
+.register-box button {
+  width: 100%;
+  padding: 12px;
+  background: #38bdf8;
+  border: none;
+  margin-top: 11px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.register-box button:hover {
+  background: #0ea5e9;
+}
+
+/* 📱 mobile */
+@media (max-width: 500px) {
+  .register-box {
+    width: 90%;
+    margin-top: -76px;
+  }
+
+
+  .role-section label {
+    display: block;
+    margin-bottom: 5px;
+  }
+}

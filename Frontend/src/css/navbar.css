@@ -1,0 +1,186 @@
+/* ===== Navbar Base ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #ffffff;
+  /* color: white; */
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+.profile {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Logo */
+.logo h1 {
+  color: rgb(68, 68, 226);
+  font-size: 24px;
+  font-weight: bold;
+  font-family: cursive;
+}
+
+/* ===== Menu (Desktop) ===== */
+.middle ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.link {
+  text-decoration: none;
+  /* color: white; */
+  font-size: 16px;
+}
+
+.link li {
+  position: relative;
+  top: 2px;
+  font-family: cursive;
+}
+
+.link li:hover {
+  color: #38bdf8;
+}
+
+/* Right Buttons */
+.end {
+  display: flex;
+  gap: 15px;
+}
+
+.end button {
+  position: relative;
+  top: 2px;
+  font-family: cursive;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #38bdf8;
+  color: rgb(101, 49, 49);
+  
+  font-weight: 500;
+}
+
+.end button:hover {
+  background-color: #0ea5e9;
+}
+
+/* ===== Hamburger ===== */
+.hamburger {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* ===== Tablet ===== */
+@media (max-width: 992px) {
+  .middle ul {
+    gap: 20px;
+  }
+
+  .end button {
+    padding: 6px 12px;
+  }
+}
+
+
+.profile {
+  position: relative;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.dropdown {
+  position: absolute;
+  right: 0;
+  top: 55px;
+  background: white;
+  width: 150px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  padding: 10px;
+  z-index: 100;
+}
+
+.dropdown .username {
+  font-weight: bold;
+  text-align: center;
+}
+
+.username{
+  margin-bottom: 11px;
+}
+
+.dropdown li {
+  list-style: none;
+  padding: 8px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.dropdown li:hover {
+  background: #f0f0f0;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 768px) {
+
+  .hamburger {
+    display: block;
+  }
+
+  .dropdown{
+    position: absolute;
+    left:-60px;
+  }
+  /* Hide menu initially */
+  .middle {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    /* background-color: #0f172a; */
+    display: none;
+    /* background-color: rgb(229, 220, 219); */
+    text-align: center;
+    background-color: rgb(239, 239, 239);
+    padding: 20px 0;
+  }
+
+  .middle ul {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .middle.active {
+    display: block;
+  }
+
+  /* Buttons section */
+  .end {
+    position: absolute;
+    top: 250px;
+    left: 0;
+    width: 100%;
+    /* background-color: #4f6087; */
+    background-color: rgb(239, 239, 239);
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 20px;
+  }
+
+  .end.active {
+    display: flex;
+  }
+
+  .end button {
+    width: 100%;
+  }
+}

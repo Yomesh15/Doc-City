@@ -1,0 +1,62 @@
+.specialties {
+  padding: 60px 20px;
+  background: #f9fbff;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  color: #1a2b49;
+  margin-bottom: 40px;
+}
+
+/* Grid Layout */
+.specialties-container {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Card */
+.specialty-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.specialty-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.icon {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.specialty-card h3 {
+  font-size: 1.2rem;
+  color: #333;
+}
+
+/* 🔥 Responsive */
+@media (max-width: 900px) {
+  .specialties-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .specialties-container {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+}
